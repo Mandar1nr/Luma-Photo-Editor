@@ -1,0 +1,11 @@
+U²-Net, Xuebin Qin et al., "U²-Net: Going Deeper with Nested U-Structure for Salient Object Detection" (2020).
+Source: https://github.com/xuebinqin/U-2-Net (Apache License 2.0).
+ONNX conversion distributed by rembg, Daniel Gatis (MIT): https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx
+
+LaMa, Roman Suvorov et al., "Resolution-robust Large Mask Inpainting with Fourier Convolutions" (WACV 2022).
+Original LaMa repository: https://github.com/advimman/lama
+ONNX conversion distributed by Carve under the Apache License 2.0: https://huggingface.co/Carve/LaMa-ONNX
+File: lama_fp32.onnx, included unmodified as lama.onnx. Both model files use the accompanying Apache License 2.0.
+The program uses Windows ML supplied by Windows. No endorsement by the original authors is implied.
+
+The unmodified LibRaw 0.22.3 binary is included under CDDL 1.0. Its source and full notices are supplied with the source archive in ai/LibRaw.zip and available at https://www.libraw.org/data/LibRaw-0.22.3-Win64.zip .

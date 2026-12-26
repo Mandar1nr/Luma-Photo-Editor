@@ -1,0 +1,36 @@
+#modal:is(:has(#penStudio),:has(#backups),:has(#batchBox),:has(#liveEditor),:has(#guide4),:has(#economy)){background:#303135;border-radius:9px;border-color:#56575e;width:min(490px,95vw);padding:21px}
+#modal:is(:has(#penStudio),:has(#backups),:has(#batchBox),:has(#liveEditor),:has(#guide4),:has(#economy)) h2{font-size:17px;border-color:#494b52;margin-bottom:15px}
+#modal:has(#penStudio),#modal:has(#liveEditor){width:min(820px,95vw)}
+#penStudio{display:grid;grid-template-columns:1.06fr 1fr;gap:21px}
+#penBank{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#penBank button{display:flex;flex-direction:column;height:auto;padding:6px;gap:2px;background:#242529;border:1px solid #494a50;color:#d8dadf;border-radius:6px;justify-content:center}
+#penBank button.chosen,#penBank button:hover{border-color:#75bbff;color:white;background:#273e56}
+#penBank canvas{max-width:100%}
+#penPreview{display:block;width:100%;background:#191b20;border-radius:6px}
+#penParams label,#penParams .row{font-size:13px}
+#modal #penParams .sl input{width:48%;max-width:48%}
+#penParams .sl output{min-width:56px}
+#liveEditor{display:grid;grid-template-columns:1.16fr 1fr;gap:20px;min-height:230px}
+#recipeSample{align-self:center;display:grid;place-items:center;background-color:#1c1d21;border-radius:6px;overflow:hidden}
+#recipeSample canvas{max-width:100%;max-height:50vh}
+#recipeControls{overflow:auto;max-height:55vh;padding:0 6px}
+#recipeControls details{border-top:1px solid #46474d;padding:12px 0}
+#recipeControls summary{cursor:pointer;font-weight:600}
+#recipeControls summary:hover,#guide4 b{color:#91ceff}
+#modal #recipeControls .sl{gap:3px;font-size:12px}
+#modal #recipeControls .sl input{max-width:40%}
+#pickPhotos{display:flex;height:74px;gap:10px;align-items:center;justify-content:center;background:#243547;border:1px dashed #5993c7;color:#bde1ff;border-radius:6px;cursor:pointer}
+#pickPhotos:hover{background:#304865}
+#batchBox small,#backups small,#guide4 p,#economy p{font-size:13px;color:#cbccd3;line-height:1.5}
+#batchBox progress{display:block;margin-top:12px;width:100%;accent-color:#6dc3ff}
+#batchStatus,#batchErrors{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text}
+#batchErrors{max-height:100px;overflow:auto;color:#ffb295}
+.recoveryList{max-height:42vh;overflow:auto;border-block:1px solid #4a4b52}
+#backupLabel{font-size:11px;white-space:nowrap;color:#b1d9fc}
+#backupLabel.warning{color:#ffbb85}
+#modal:has(#backups){width:min(550px,94vw)}
+#modal .row[data-index]{gap:5px}
+#modal .row[data-index] button.grow{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+@media(max-height:670px){#penParams .sl,#penParams .row{margin:7px 0}#penBank canvas{height:43px;object-fit:contain}#penPreview{height:68px;object-fit:contain}}
+@media(max-width:1090px){#options:has(#paint) #tip{display:none}#options:has(#paint) .sep{display:none}}
+

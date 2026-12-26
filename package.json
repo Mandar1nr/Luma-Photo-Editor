@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "ag-psd": "^34.2.9",
+    "fflate": "^0.8.4",
+    "gifenc": "^1.0.3",
+    "lucide-static": "^1.96.0"
+  }
+}

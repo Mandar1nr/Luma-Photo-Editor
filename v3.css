@@ -1,0 +1,26 @@
+#aiMenu{background:#244c74;color:#dceeff;padding:0 9px;gap:5px}
+#aiMenu svg{width:14px}
+#aiMenu:hover{background:#196fbd}
+#aiView,#retPreview,#labSource{border-radius:4px;overflow:hidden;margin-bottom:13px}
+#labSource{display:grid;justify-items:center;gap:7px}
+#labPic{width:100%;height:clamp(100px,25vh,250px);object-fit:contain;cursor:zoom-in;background:#242424}
+.busyLine{height:4px;background:linear-gradient(90deg,#363b42,#76ccff,#2562bb,#363b42);background-size:250%;animation:waitJob 1.3s infinite linear}
+@keyframes waitJob{from{background-position:0%}to{background-position:165%}}
+#movie{position:absolute;z-index:2;background:repeating-conic-gradient(#bbb 0 25%,#eee 0 50%) 0 0 /16px 16px}
+#timeline{height:119px;flex:none;background:#424242;border-top:3px solid #272727;overflow:hidden;position:relative;z-index:3}
+#timeline>.row{padding:3px 9px;gap:4px;background:#393939;overflow:auto;scrollbar-width:thin}
+#timeline>.row b,#frameCount{white-space:nowrap;margin-right:9px}
+#frameCount{color:var(--mut)}
+#timeline svg{width:14px;height:14px}
+#timeline #frameMs{background:#242424;width:65px;flex:none}
+@media(max-width:1110px){#timeline>.row b{display:none}#timeline>.row button{padding:0 4px}#timeline>.row{gap:3px}}
+#frameStrip{padding:5px 8px;display:flex;gap:6px;overflow:auto;scrollbar-width:thin}
+.frameTile{background:#313131;display:flex;flex-direction:column;width:80px;height:65px;justify-content:space-between;padding:5px 3px;gap:2px;box-shadow:inset 0 0 0 1px #333}
+.frameTile span{font-size:10px}
+.frameTile.current{box-shadow:inset 0 0 0 2px #66b5ff;background:#26537a}
+.frameTile.playing{box-shadow:inset 0 0 0 2px #f5e195}
+article:has(#timeline:not([hidden])) #contextBar{display:none}
+@media(max-width:1190px){#menus button{padding:0 5px}#brand span{display:none}header .sep{display:none}#export span{display:none}#export{padding:0 8px}}
+@media(max-width:1040px){header [data-do=open],header [data-do=save],header [data-do=redo],header [data-do=undo]{display:none}#menus button{font-size:11px;padding:0 4px}#aiMenu svg{display:none}#menus{overflow:auto;scrollbar-width:none}}
+@media(max-height:775px){.modal:has(#labSource) .sl{margin:6px 0}.modal:has(#labSource) #labPic{height:18vh}}
+

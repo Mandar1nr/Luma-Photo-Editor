@@ -1,0 +1,10 @@
+{
+  "luma": 1,
+  "name": "Серебро • чёрно-белая плёнка",
+  "steps": [
+    { "filter": "gray", "values": [] },
+    { "filter": "curves", "values": [9, 52, 133, 207, 247] },
+    { "filter": "grain", "values": [18] },
+    { "filter": "vignette", "values": [24, 42] }
+  ]
+}
